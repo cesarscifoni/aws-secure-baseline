@@ -21,7 +21,7 @@ aws-secure-baseline/
 │       ├── budget-alerts/    # Alertas de custo (80% e 100%)
 │       └── region-lockdown/  # IAM policy bloqueando regiões não autorizadas
 │
-└── aft/                 # Vertente 2: via Account Factory for Terraform (em breve)
+└── aft/                 # Vertente 2: via Account Factory for Terraform (planejado / roadmap)
 ```
 
 ## Cobertura de hardening
@@ -62,7 +62,7 @@ aws-secure-baseline/
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/aws-secure-baseline
+git clone https://github.com/cesarscifoni/aws-secure-baseline
 cd aws-secure-baseline/standalone
 
 # 2. Configure suas variáveis
@@ -111,7 +111,7 @@ O flag `enabled` controla todos os módulos de uma vez — ao setar `false`, o T
 
 ### GuardDuty — Detector ativo
 
-![GuardDuty](docs/print_guarduty.png)
+![GuardDuty](docs/print_guardduty.png)
 
 ### Security Hub — CIS + FSBP standards
 
